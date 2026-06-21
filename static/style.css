@@ -1,0 +1,45 @@
+body {
+    background: #1b2838;
+    color: #fff;
+    font-family: "Microsoft YaHei", sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #66c0f4;
+}
+
+#case-img {
+    width: 200px;
+    margin: 20px;
+}
+
+#open-btn {
+    background: #66c0f4;
+    color: #1b2838;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#open-btn:hover {
+    background: #fff;
+}
+
+.weapon-card {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 20px 40px;
+    border: 3px solid;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.3);
+}
+
+.weapon-card img {
+    width: 300px;
+}
